@@ -1,0 +1,9 @@
+-+
+-DCCI
+-D_IDA_XL
+-DWINNT
+-IC:\Users\psthe\OneDrive\Desktop\Thevasharma\LoadRunner working files\MFS_S01_RegisterMarchant
+-IC:\Program Files (x86)\Canon\Easy-WebPrint EX\include
+-ec:\users\psthe\onedrive\desktop\thevasharma\loadrunner working files\mfs_s01_registermarchant\\logfile.log
+c:\users\psthe\onedrive\desktop\thevasharma\loadrunner working files\mfs_s01_registermarchant\\combined_MFS_S01_RegisterMarchant.c
+c:\users\psthe\onedrive\desktop\thevasharma\loadrunner working files\mfs_s01_registermarchant\\pre_cci.c
